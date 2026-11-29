@@ -312,21 +312,15 @@
 	}
 
 	function layoutUrl() {
-		return (window.OC && window.OC.generateUrl)
-			? window.OC.generateUrl('/apps/homecheck/api/layout')
-			: '/index.php/apps/homecheck/api/layout';
+		return window.OC.generateUrl('/apps/homecheck/api/layout');
 	}
 
 	function defaultLandingUrl() {
-		return (window.OC && window.OC.generateUrl)
-			? window.OC.generateUrl('/apps/homecheck/api/default-landing')
-			: '/index.php/apps/homecheck/api/default-landing';
+		return window.OC.generateUrl('/apps/homecheck/api/default-landing');
 	}
 
 	function syncAppOrderUrl() {
-		return (window.OC && window.OC.generateUrl)
-			? window.OC.generateUrl('/apps/homecheck/api/sync-apporder')
-			: '/index.php/apps/homecheck/api/sync-apporder';
+		return window.OC.generateUrl('/apps/homecheck/api/sync-apporder');
 	}
 
 	function scheduleSave() {
