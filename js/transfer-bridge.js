@@ -85,7 +85,9 @@
 		for (const prev of existing) {
 			if (prev.getAttribute('data-hmk-toast-key') === dedupKey) {
 				if (prev._hmkDismissTimer) window.clearTimeout(prev._hmkDismissTimer);
-				prev._hmkDismissTimer = window.setTimeout(() => prev.remove(), k === 'error' ? 7000 : 4000);
+				if (k !== 'error') {
+					prev._hmkDismissTimer = window.setTimeout(() => prev.remove(), 4000);
+				}
 				return;
 			}
 		}
@@ -122,7 +124,9 @@
 		toastEl.appendChild(content);
 		toastEl.appendChild(close);
 		container.appendChild(toastEl);
-		toastEl._hmkDismissTimer = window.setTimeout(() => toastEl.remove(), k === 'error' ? 7000 : 4000);
+		if (k !== 'error') {
+			toastEl._hmkDismissTimer = window.setTimeout(() => toastEl.remove(), 4000);
+		}
 	}
 	function live(text) {
 		const el = document.getElementById('hmk-transfer-result-live');
