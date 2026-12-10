@@ -21,6 +21,7 @@ use OCP\AppFramework\Bootstrap\IBootstrap;
 use OCP\AppFramework\Bootstrap\IRegistrationContext;
 use OCP\IConfig;
 use OCP\IDBConnection;
+use OCA\HomeCheck\Repair\VerifyDeployedTree;
 
 class Application extends App implements IBootstrap
 {
@@ -33,6 +34,9 @@ class Application extends App implements IBootstrap
 
 	public function register(IRegistrationContext $context): void
 	{
+		$context->registerService(VerifyDeployedTree::class, function ($c): VerifyDeployedTree {
+			return new VerifyDeployedTree();
+		});
 		$context->registerService(UninstallCleanup::class, function ($c): UninstallCleanup {
 			return new UninstallCleanup(
 				$c->get(IDBConnection::class),

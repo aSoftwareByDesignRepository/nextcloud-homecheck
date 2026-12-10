@@ -86,6 +86,9 @@ Aus dem Nextcloud-App-Menü wird ein persönliches Zuhause: Die Apps, die Sie ö
 		<command>OCA\HomeCheck\Command\ConfigReconcileCommand</command>
 	</commands>
 	<repair-steps>
+		<pre-migration>
+			<step>OCA\HomeCheck\Repair\VerifyDeployedTree</step>
+		</pre-migration>
 		<uninstall>
 			<step>OCA\HomeCheck\Repair\UninstallDropTables</step>
 			<step>OCA\HomeCheck\Repair\UninstallCleanup</step>
