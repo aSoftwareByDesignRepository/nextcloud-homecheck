@@ -48,7 +48,7 @@ $adminI18nJson = json_encode($adminI18n, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_
 				href="https://nextcloud.software-by-design.de/"
 				target="_blank"
 				rel="noopener noreferrer"
-			><?php p($l->t('More Nextcloud apps from Software by Design')); ?><span class="hidden-visually"> <?php p($l->t('(opens in a new window)')); ?></span></a>
+			><?php p($l->t('More Nextcloud apps from Software by Design')); ?><span class="hidden-visually"> <?php p($l->t('(opens in a new tab)')); ?></span></a>
 		</p>
 	</div>
 </div>

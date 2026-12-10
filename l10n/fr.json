@@ -218,6 +218,14 @@
 		"Writing settings": "Écriture des paramètres",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Tu peux fermer ceci — le résultat est enregistré et affiché sous « Dernier transfert ».",
 		"You do not have the rights for this action.": "Tu n’as pas les droits pour cette action.",
-		"Your apps": "Tes apps"
+		"Your apps": "Tes apps",
+		"Internal error": "Erreur interne",
+		"Layout was updated elsewhere — reload and try again": "La disposition a été modifiée ailleurs — rechargez puis réessayez",
+		"The layout is invalid — check the JSON structure and try again.": "La disposition est invalide — vérifiez la structure JSON puis réessayez.",
+		"The layout is too large — remove entries and try again.": "La disposition est trop volumineuse — supprimez des éléments puis réessayez.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Un dossier ou une entrée d’application est invalide — vérifiez les noms et les éléments puis réessayez.",
+		"The request is incomplete or invalid — check the values and try again.": "La requête est incomplète ou invalide — vérifiez les valeurs puis réessayez.",
+		"Log in again to continue.": "Connecte-toi de nouveau pour continuer.",
+		"You do not have permission to change these settings.": "Tu n’as pas l’autorisation de modifier ces paramètres."
 	}
 }

@@ -217,7 +217,15 @@
 		"Writing settings": "A escrever definições",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Pode fechar isto — o resultado é guardado e mostrado em “Última transferência”.",
 		"You do not have the rights for this action.": "Não tem permissões para esta ação.",
-		"Your apps": "As suas aplicações"
+		"Your apps": "As suas aplicações",
+		"Internal error": "Erro interno",
+		"Layout was updated elsewhere — reload and try again": "A disposição foi alterada noutro local — recarregue e tente novamente",
+		"The layout is invalid — check the JSON structure and try again.": "A disposição é inválida — verifique a estrutura JSON e tente novamente.",
+		"The layout is too large — remove entries and try again.": "A disposição é demasiado grande — remova itens e tente novamente.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Uma pasta ou entrada de aplicação é inválida — verifique nomes e itens e tente novamente.",
+		"The request is incomplete or invalid — check the values and try again.": "O pedido está incompleto ou é inválido — verifique os valores e tente novamente.",
+		"Log in again to continue.": "Inicie sessão novamente para continuar.",
+		"You do not have permission to change these settings.": "Não tem permissão para alterar estas definições."
 	},
 	"pluralForm": "nplurals=2; plural=(n > 1);"
 }

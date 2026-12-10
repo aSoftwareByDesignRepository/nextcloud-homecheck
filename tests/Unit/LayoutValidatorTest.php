@@ -73,7 +73,7 @@ final class LayoutValidatorTest extends TestCase
 	public function testRejectsHiddenAlsoOnHome(): void
 	{
 		$this->expectException(DomainException::class);
-		$this->expectExceptionMessageMatches('/Hidden app also on home/i');
+		$this->expectExceptionMessageMatches('/folder or app entry is invalid/i');
 		$this->v->validate([
 			'version' => 1,
 			'revision' => 0,
@@ -87,7 +87,7 @@ final class LayoutValidatorTest extends TestCase
 	public function testRejectsDuplicateApp(): void
 	{
 		$this->expectException(DomainException::class);
-		$this->expectExceptionMessageMatches('/duplicate/i');
+		$this->expectExceptionMessageMatches('/folder or app entry is invalid/i');
 		$this->v->validate([
 			'version' => 1,
 			'revision' => 0,
@@ -188,7 +188,7 @@ final class LayoutValidatorTest extends TestCase
 	public function testRejectsOversizedJsonPayload(): void
 	{
 		$this->expectException(DomainException::class);
-		$this->expectExceptionMessageMatches('/size limit/i');
+		$this->expectExceptionMessageMatches('/too large/i');
 		$this->v->validate([
 			'version' => 1,
 			'revision' => 0,

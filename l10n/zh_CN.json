@@ -207,6 +207,14 @@
 		"Writing settings": "正在写入设置",
 		"You can close this — the result is saved and shown under “Last transfer”.": "您可以关闭此页——结果已保存并显示在“上次传输”下。",
 		"You do not have the rights for this action.": "您没有此操作的权限。",
-		"Your apps": "你的应用"
+		"Your apps": "你的应用",
+		"Internal error": "内部错误",
+		"Layout was updated elsewhere — reload and try again": "布局已在其他地方更新 — 请重新加载并重试",
+		"The layout is invalid — check the JSON structure and try again.": "布局无效 — 请检查 JSON 结构，然后重试。",
+		"The layout is too large — remove entries and try again.": "布局过大——请移除条目，然后重试。",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "文件夹或应用程序条目无效 — 请检查名称和条目，然后重试。",
+		"The request is incomplete or invalid — check the values and try again.": "请求不完整或无效——请检查值，然后重试。",
+		"Log in again to continue.": "请重新登录以继续。",
+		"You do not have permission to change these settings.": "您没有权限更改这些设置。"
 	}
 }

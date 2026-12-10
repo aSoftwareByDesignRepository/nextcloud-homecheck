@@ -26,6 +26,7 @@ class AdminSettings implements ISettings
 	{
 		Util::addScript(Application::APP_ID, 'admin');
 		Util::addScript(Application::APP_ID, 'common/app-feedback');
+		Util::addStyle(Application::APP_ID, 'common/tokens');
 		Util::addStyle(Application::APP_ID, 'app');
 		return new TemplateResponse(Application::APP_ID, 'admin', [
 			'template' => $this->layouts->getAdminTemplate(),

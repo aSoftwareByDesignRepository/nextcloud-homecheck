@@ -218,6 +218,14 @@
 		"Writing settings": "Instellingen worden geschreven",
 		"You can close this — the result is saved and shown under “Last transfer”.": "U kunt dit sluiten — het resultaat wordt opgeslagen en getoond onder “Laatste overdracht”.",
 		"You do not have the rights for this action.": "U heeft geen rechten voor deze actie.",
-		"Your apps": "Jouw apps"
+		"Your apps": "Jouw apps",
+		"Internal error": "Interne fout",
+		"Layout was updated elsewhere — reload and try again": "De indeling is elders gewijzigd — vernieuw en probeer opnieuw",
+		"The layout is invalid — check the JSON structure and try again.": "De indeling is ongeldig — controleer de JSON-structuur en probeer opnieuw.",
+		"The layout is too large — remove entries and try again.": "De indeling is te groot — verwijder items en probeer opnieuw.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Een map- of app-item is ongeldig — controleer namen en items en probeer opnieuw.",
+		"The request is incomplete or invalid — check the values and try again.": "De aanvraag is onvolledig of ongeldig — controleer de waarden en probeer opnieuw.",
+		"Log in again to continue.": "Log opnieuw in om door te gaan.",
+		"You do not have permission to change these settings.": "Je hebt geen toestemming om deze instellingen te wijzigen."
 	}
 }

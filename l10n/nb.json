@@ -218,6 +218,14 @@
 		"Writing settings": "Skriver innstillinger",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Du kan lukke dette — resultatet lagres og vises under “Siste overføring”.",
 		"You do not have the rights for this action.": "Du har ikke rettigheter for denne handlingen.",
-		"Your apps": "Dine apper"
+		"Your apps": "Dine apper",
+		"Internal error": "Intern feil",
+		"Layout was updated elsewhere — reload and try again": "Oppsettet ble endret et annet sted — last inn på nytt og prøv igjen",
+		"The layout is invalid — check the JSON structure and try again.": "Oppsettet er ugyldig — kontroller JSON-strukturen og prøv igjen.",
+		"The layout is too large — remove entries and try again.": "Oppsettet er for stort — fjern elementer og prøv igjen.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "En mappe- eller app-post er ugyldig — kontroller navn og elementer og prøv igjen.",
+		"The request is incomplete or invalid — check the values and try again.": "Forespørselen er ufullstendig eller ugyldig — kontroller verdiene og prøv igjen.",
+		"Log in again to continue.": "Logg inn igjen for å fortsette.",
+		"You do not have permission to change these settings.": "Du har ikke tillatelse til å endre disse innstillingene."
 	}
 }

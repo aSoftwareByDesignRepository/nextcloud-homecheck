@@ -185,6 +185,14 @@ OC.L10N.register(
 	"Writing settings" : "Writing settings",
 	"You can close this — the result is saved and shown under “Last transfer”." : "You can close this — the result is saved and shown under “Last transfer”.",
 	"You do not have the rights for this action." : "You do not have the rights for this action.",
-	"Your apps" : "Your apps"
+	"Your apps" : "Your apps",
+	"Internal error" : "Internal error",
+	"Layout was updated elsewhere — reload and try again" : "Layout was updated elsewhere — reload and try again",
+	"The layout is invalid — check the JSON structure and try again." : "The layout is invalid — check the JSON structure and try again.",
+	"The layout is too large — remove entries and try again." : "The layout is too large — remove entries and try again.",
+	"A folder or app entry is invalid — check the names and entries, then try again." : "A folder or app entry is invalid — check the names and entries, then try again.",
+	"The request is incomplete or invalid — check the values and try again." : "The request is incomplete or invalid — check the values and try again.",
+	"Log in again to continue." : "Log in again to continue.",
+	"You do not have permission to change these settings." : "You do not have permission to change these settings."
 	}
 );

@@ -10,7 +10,7 @@ test.describe('HomeCheck first view — instant clarity', () => {
 	});
 
 	test('vendor credit after panes links to Software by Design site', async ({ page }) => {
-		const credit = page.locator('.hmk-credit__link');
+		const credit = page.locator('#homecheck-app .hmk-credit__link');
 		await expect(credit).toBeVisible();
 		await expect(credit).toHaveAttribute('href', 'https://nextcloud.software-by-design.de/');
 		await expect(credit).toHaveAttribute('target', '_blank');
@@ -36,7 +36,7 @@ test.describe('HomeCheck first view — instant clarity', () => {
 			spacer.style.cssText = 'width:100%;height:2200px;flex:0 0 auto;pointer-events:none;';
 			panels.appendChild(spacer);
 		});
-		const credit = page.locator('.hmk-credit__link');
+		const credit = page.locator('#homecheck-app .hmk-credit__link');
 		await credit.scrollIntoViewIfNeeded();
 		await expect(credit).toBeVisible();
 		const layout = await page.evaluate(() => {

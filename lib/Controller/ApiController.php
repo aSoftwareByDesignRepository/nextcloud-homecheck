@@ -18,6 +18,7 @@ use OCP\AppFramework\Http\JSONResponse;
 use OCP\IGroupManager;
 use OCP\IRequest;
 use OCP\IUserSession;
+use OCP\L10N\IFactory;
 
 class ApiController extends Controller
 {
@@ -29,6 +30,7 @@ class ApiController extends Controller
 		private readonly IUserSession $userSession,
 		private readonly IGroupManager $groupManager,
 		private readonly LayoutService $layouts,
+		private readonly ?IFactory $l10nFactory = null,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -64,7 +66,7 @@ class ApiController extends Controller
 				}
 			}
 			if (!is_array($layout) || !isset($layout['items'])) {
-				return $this->fail('layout_version', Http::STATUS_BAD_REQUEST, 'Missing layout');
+				return $this->fail('layout_version', Http::STATUS_BAD_REQUEST, 'The request is incomplete or invalid — check the values and try again.');
 			}
 			$result = $this->layouts->saveForUser($uid, $layout);
 			if (!$result['apporderSynced']) {
@@ -113,7 +115,7 @@ class ApiController extends Controller
 			$hasEnable = array_key_exists('enable', $params);
 			$hasDismiss = array_key_exists('dismiss', $params);
 			if (!$hasEnable && !$hasDismiss) {
-				return $this->fail('validation_failed', Http::STATUS_BAD_REQUEST, 'enable or dismiss required');
+				return $this->fail('validation_failed', Http::STATUS_BAD_REQUEST, 'The request is incomplete or invalid — check the values and try again.');
 			}
 			/* Strict bool: only 1/'1'/'true'/true and 0/'0'/'false'/false are legal.
 			   Garbage must be rejected — never silently coerced into a write. */
@@ -169,7 +171,7 @@ class ApiController extends Controller
 				return $this->ok(['template' => $saved]);
 			}
 			if (!is_array($template)) {
-				return $this->fail('layout_version', Http::STATUS_BAD_REQUEST, 'Missing template');
+				return $this->fail('layout_version', Http::STATUS_BAD_REQUEST, 'The request is incomplete or invalid — check the values and try again.');
 			}
 			$saved = $this->layouts->saveAdminTemplate($template, $actorUid);
 			return $this->ok(['template' => $saved]);
@@ -197,9 +199,22 @@ class ApiController extends Controller
 		}
 		throw new DomainException(
 			'validation_failed',
-			$field . ' must be a boolean (1/0/true/false)',
+			'The request is incomplete or invalid — check the values and try again.',
 			Http::STATUS_BAD_REQUEST,
 		);
+	}
+
+	/**
+	 * Catalog msgid → request-locale text at the API boundary. Throw sites keep
+	 * stable English msgids; unit tests may construct the controller without the
+	 * factory and then honestly fall back to the msgid.
+	 */
+	protected function localizeErrorMessage(string $msgid): string
+	{
+		if ($this->l10nFactory === null) {
+			return $msgid;
+		}
+		return $this->l10nFactory->get('homecheck')->t($msgid);
 	}
 
 	private function fromDomain(DomainException $e): JSONResponse
@@ -211,7 +226,7 @@ class ApiController extends Controller
 	{
 		$user = $this->userSession->getUser();
 		if ($user === null) {
-			throw new DomainException('unauthorized', 'Login required', 401);
+			throw new DomainException('unauthorized', 'Log in again to continue.', 401);
 		}
 		return $user->getUID();
 	}
@@ -220,10 +235,10 @@ class ApiController extends Controller
 	{
 		$user = $this->userSession->getUser();
 		if ($user === null) {
-			throw new DomainException('unauthorized', 'Login required', 401);
+			throw new DomainException('unauthorized', 'Log in again to continue.', 401);
 		}
 		if (!$this->groupManager->isAdmin($user->getUID())) {
-			throw new DomainException('forbidden', 'Admin required', 403);
+			throw new DomainException('forbidden', 'You do not have permission to change these settings.', 403);
 		}
 		return $user->getUID();
 	}

@@ -206,7 +206,15 @@
 		"Writing settings": "Ayarlar yazılıyor",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Bunu kapatabilirsiniz — sonuç kaydedilir ve “Son aktarım” altında gösterilir.",
 		"You do not have the rights for this action.": "Bu işlem için yetkiniz yok.",
-		"Your apps": "Uygulamaların"
+		"Your apps": "Uygulamaların",
+		"Internal error": "Dahili hata",
+		"Layout was updated elsewhere — reload and try again": "Düzen başka bir yerde değiştirildi — yeniden yükleyip tekrar deneyin",
+		"The layout is invalid — check the JSON structure and try again.": "Düzen geçersiz — JSON yapısını kontrol edip tekrar deneyin.",
+		"The layout is too large — remove entries and try again.": "Düzen çok büyük — öğeleri kaldırıp tekrar deneyin.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Bir klasör veya uygulama girdisi geçersiz — adları ve öğeleri kontrol edip tekrar deneyin.",
+		"The request is incomplete or invalid — check the values and try again.": "İstek eksik veya geçersiz — değerleri kontrol edip tekrar deneyin.",
+		"Log in again to continue.": "Devam etmek için yeniden giriş yapın.",
+		"You do not have permission to change these settings.": "Bu ayarları değiştirme izniniz yok."
 	},
 	"pluralForm": "nplurals=1; plural=0;"
 }

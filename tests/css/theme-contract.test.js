@@ -10,7 +10,9 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..', '..');
-const css = fs.readFileSync(path.join(root, 'css/app.css'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'css/common/tokens.css'), 'utf8')
+	+ '\n'
+	+ fs.readFileSync(path.join(root, 'css/app.css'), 'utf8');
 
 let failed = 0;
 function ok(cond, msg) {

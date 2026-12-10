@@ -285,8 +285,8 @@ test.describe('App Store screenshots', () => {
 		await expect(page.locator('#hmk-edit-hint')).toBeHidden();
 
 		/* 08 — Vendor credit at end of page */
-		await page.locator('.hmk-credit__link').scrollIntoViewIfNeeded();
-		await expect(page.locator('.hmk-credit__link')).toBeVisible();
+		await page.locator('#homecheck-app .hmk-credit__link').scrollIntoViewIfNeeded();
+		await expect(page.locator('#homecheck-app .hmk-credit__link')).toBeVisible();
 		await shot(page, 'homecheck-screenshot-08.png');
 
 		/* 09 — Admin seed settings (isolate HomeCheck section) */

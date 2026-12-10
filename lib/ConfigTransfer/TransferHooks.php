@@ -39,7 +39,7 @@ final class TransferHooks implements ConfigTransferHooks
 	public function requireTransferAdmin(string $uid): void
 	{
 		if ($uid === '' || !$this->groupManager->isAdmin($uid)) {
-			throw new DomainException('forbidden', 'Admin required', 403);
+			throw new DomainException('forbidden', 'You do not have permission to change these settings.', 403);
 		}
 	}
 

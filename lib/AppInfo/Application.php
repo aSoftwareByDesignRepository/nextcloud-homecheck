@@ -52,6 +52,16 @@ class Application extends App implements IBootstrap
 		$context->registerService(ILayoutWriteGuard::class, function ($c): ILayoutWriteGuard {
 			return $c->get(LayoutWriteGuard::class);
 		});
+		$context->registerService(\OCA\HomeCheck\Controller\ApiController::class, function ($c): \OCA\HomeCheck\Controller\ApiController {
+			return new \OCA\HomeCheck\Controller\ApiController(
+				'homecheck',
+				$c->get(\OCP\IRequest::class),
+				$c->get(\OCP\IUserSession::class),
+				$c->get(\OCP\IGroupManager::class),
+				$c->get(\OCA\HomeCheck\Service\LayoutService::class),
+				$c->get(\OCP\L10N\IFactory::class),
+			);
+		});
 		$context->registerMiddleware(ApiExceptionMiddleware::class);
 		$context->registerDashboardWidget(LauncherWidget::class);
 

@@ -24,11 +24,15 @@ trait ApiJsonTrait
 	 */
 	protected function fail(string $code, int $status, ?string $message = null, ?array $payload = null): JSONResponse
 	{
+		$message ??= $code;
+		if (method_exists($this, 'localizeErrorMessage')) {
+			$message = $this->localizeErrorMessage($message);
+		}
 		$body = [
 			'ok' => false,
 			'error' => [
 				'code' => $code,
-				'message' => $message ?? $code,
+				'message' => $message,
 			],
 		];
 		if ($payload !== null) {

@@ -17,6 +17,7 @@ declare(strict_types=1);
  * @var \OCP\IL10N $l
  */
 $appId = 'homecheck';
+style($appId, 'common/tokens');
 style($appId, 'app');
 style($appId, 'common/transfer');
 script($appId, 'transfer-bridge');

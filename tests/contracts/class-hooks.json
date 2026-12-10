@@ -1,0 +1,9 @@
+{
+	"hmk-dialog--confirm": "dialog-kind modifier on styled .hmk-dialog; confirm chrome is carried by the base dialog plus its message/actions children",
+	"hmk-dialog--picker": "dialog-kind modifier on styled .hmk-dialog; picker chrome is carried by the base dialog plus its list children",
+	"hmk-dialog--prompt": "dialog-kind modifier on styled .hmk-dialog; prompt chrome is carried by the base dialog plus its form children",
+	"hmk-dialog__close": "semantic close-action marker on styled .hmk-touch-btn/button-vue tertiary control; no additional visual chrome intended",
+	"hmk-section": "semantic section marker on styled .hmk-card; section rhythm is carried by .hmk-section__header/__sub",
+	"hmk-shell--dashboard": "layout variant marker on styled .hmk-shell.hmk-shell--wide; no additional visual chrome intended",
+	"hmk-transfer-main": "page-variant marker on styled .hmk-main; transfer content chrome is carried by the cards/sections inside"
+}

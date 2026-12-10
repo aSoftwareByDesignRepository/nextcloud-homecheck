@@ -185,6 +185,14 @@ OC.L10N.register(
 	"Writing settings" : "正在寫入設定",
 	"You can close this — the result is saved and shown under “Last transfer”." : "您可以關閉此頁——結果已儲存並顯示在“上次傳輸”下。",
 	"You do not have the rights for this action." : "您沒有此操作的授權。",
-	"Your apps" : "你的應用"
+	"Your apps" : "你的應用",
+	"Internal error" : "內部錯誤",
+	"Layout was updated elsewhere — reload and try again" : "版面配置已在其他地方更新 — 請重新載入並再試一次",
+	"The layout is invalid — check the JSON structure and try again." : "版面無效 — 請檢查 JSON 結構，然後再試一次。",
+	"The layout is too large — remove entries and try again." : "佈局過大 — 請移除項目，然後再試一次。",
+	"A folder or app entry is invalid — check the names and entries, then try again." : "資料夾或應用程式項目無效 — 請檢查名稱和項目，然後再試一次。",
+	"The request is incomplete or invalid — check the values and try again." : "請求不完整或無效 — 請檢查數值，然後再試一次。",
+	"Log in again to continue." : "請再次登入以繼續。",
+	"You do not have permission to change these settings." : "您沒有權限變更這些設定。"
 	}
 );

@@ -218,6 +218,14 @@
 		"Writing settings": "Skriver inställningar",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Du kan stänga det här — resultatet sparas och visas under “Senaste överföring”.",
 		"You do not have the rights for this action.": "Du har inte behörighet för den här åtgärden.",
-		"Your apps": "Dina appar"
+		"Your apps": "Dina appar",
+		"Internal error": "Internt fel",
+		"Layout was updated elsewhere — reload and try again": "Layouten ändrades någon annanstans — ladda om och försök igen",
+		"The layout is invalid — check the JSON structure and try again.": "Layouten är ogiltig — kontrollera JSON-strukturen och försök igen.",
+		"The layout is too large — remove entries and try again.": "Layouten är för stor — ta bort poster och försök igen.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "En mapp- eller app-post är ogiltig — kontrollera namn och poster och försök igen.",
+		"The request is incomplete or invalid — check the values and try again.": "Begäran är ofullständig eller ogiltig — kontrollera värdena och försök igen.",
+		"Log in again to continue.": "Logga in igen för att fortsätta.",
+		"You do not have permission to change these settings.": "Du har inte behörighet att ändra dessa inställningar."
 	}
 }

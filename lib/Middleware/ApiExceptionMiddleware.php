@@ -19,12 +19,14 @@ use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\JSONResponse;
 use OCP\AppFramework\Middleware;
+use OCP\L10N\IFactory;
 use Psr\Log\LoggerInterface;
 
 class ApiExceptionMiddleware extends Middleware
 {
 	public function __construct(
 		private readonly LoggerInterface $logger,
+		private readonly ?IFactory $l10nFactory = null,
 	) {
 	}
 
@@ -44,7 +46,9 @@ class ApiExceptionMiddleware extends Middleware
 			'ok' => false,
 			'error' => [
 				'code' => 'internal_error',
-				'message' => 'Internal error',
+				'message' => $this->l10nFactory !== null
+					? $this->l10nFactory->get('homecheck')->t('Internal error')
+					: 'Internal error',
 			],
 		], Http::STATUS_INTERNAL_SERVER_ERROR);
 	}

@@ -185,6 +185,14 @@ OC.L10N.register(
 	"Writing settings" : "Scrittura delle impostazioni",
 	"You can close this — the result is saved and shown under “Last transfer”." : "Puoi chiudere — il risultato viene salvato e mostrato in “Ultimo trasferimento”.",
 	"You do not have the rights for this action." : "Non hai i permessi per questa azione.",
-	"Your apps" : "Le tue app"
+	"Your apps" : "Le tue app",
+	"Internal error" : "Errore interno",
+	"Layout was updated elsewhere — reload and try again" : "La disposizione è stata modificata altrove — ricarica e riprova",
+	"The layout is invalid — check the JSON structure and try again." : "La disposizione non è valida — controlla la struttura JSON e riprova.",
+	"The layout is too large — remove entries and try again." : "La disposizione è troppo grande — rimuovi elementi e riprova.",
+	"A folder or app entry is invalid — check the names and entries, then try again." : "Una cartella o una voce dell’app non è valida — controlla nomi ed elementi e riprova.",
+	"The request is incomplete or invalid — check the values and try again." : "La richiesta è incompleta o non valida — controlla i valori e riprova.",
+	"Log in again to continue." : "Accedi di nuovo per continuare.",
+	"You do not have permission to change these settings." : "Non hai il permesso di modificare queste impostazioni."
 	}
 );

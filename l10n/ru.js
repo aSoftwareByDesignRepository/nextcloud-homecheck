@@ -185,6 +185,14 @@ OC.L10N.register(
 	"Writing settings" : "Запись настроек",
 	"You can close this — the result is saved and shown under “Last transfer”." : "Это окно можно закрыть — результат сохранён и показан в разделе «Последний перенос».",
 	"You do not have the rights for this action." : "У вас нет прав для этого действия.",
-	"Your apps" : "Ваши приложения"
+	"Your apps" : "Ваши приложения",
+	"Internal error" : "Внутренняя ошибка",
+	"Layout was updated elsewhere — reload and try again" : "Макет был обновлен в другом месте — перезагрузите страницу и повторите попытку",
+	"The layout is invalid — check the JSON structure and try again." : "Макет недействителен — проверьте структуру JSON и повторите попытку.",
+	"The layout is too large — remove entries and try again." : "Макет слишком большой — удалите записи и повторите попытку.",
+	"A folder or app entry is invalid — check the names and entries, then try again." : "Запись папки или приложения недействительна. Проверьте названия и записи, а затем повторите попытку.",
+	"The request is incomplete or invalid — check the values and try again." : "Запрос неполный или недействительный. Проверьте значения и повторите попытку.",
+	"Log in again to continue." : "Войдите снова, чтобы продолжить.",
+	"You do not have permission to change these settings." : "У вас нет разрешения на изменение этих настроек."
 	}
 );

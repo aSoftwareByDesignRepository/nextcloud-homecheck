@@ -218,6 +218,14 @@
 		"Writing settings": "Einstellungen werden geschrieben",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Sie können dies schließen — das Ergebnis wird gespeichert und unter „Letzte Übertragung“ angezeigt.",
 		"You do not have the rights for this action.": "Sie haben keine Berechtigung für diese Aktion.",
-		"Your apps": "Ihre Apps"
+		"Your apps": "Ihre Apps",
+		"Internal error": "Interner Fehler",
+		"Layout was updated elsewhere — reload and try again": "Das Layout wurde anderweitig geändert — laden Sie neu und versuchen Sie es erneut",
+		"The layout is invalid — check the JSON structure and try again.": "Das Layout ist ungültig — prüfen Sie die JSON-Struktur und versuchen Sie es erneut.",
+		"The layout is too large — remove entries and try again.": "Das Layout ist zu groß — entfernen Sie Einträge und versuchen Sie es erneut.",
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Ein Ordner- oder App-Eintrag ist ungültig — prüfen Sie Namen und Einträge und versuchen Sie es erneut.",
+		"The request is incomplete or invalid — check the values and try again.": "Die Anfrage ist unvollständig oder ungültig — prüfen Sie die Werte und versuchen Sie es erneut.",
+		"Log in again to continue.": "Melden Sie sich erneut an, um fortzufahren.",
+		"You do not have permission to change these settings.": "Sie haben keine Berechtigung, diese Einstellungen zu ändern."
 	}
 }

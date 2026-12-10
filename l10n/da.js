@@ -185,6 +185,14 @@ OC.L10N.register(
 	"Writing settings" : "Skriver indstillinger",
 	"You can close this — the result is saved and shown under “Last transfer”." : "Du kan lukke dette — resultatet gemmes og vises under “Seneste overførsel”.",
 	"You do not have the rights for this action." : "Du har ikke rettigheder til denne handling.",
-	"Your apps" : "Dine apps"
+	"Your apps" : "Dine apps",
+	"Internal error" : "Intern fejl",
+	"Layout was updated elsewhere — reload and try again" : "Layoutet blev ændret et andet sted — genindlæs og prøv igen",
+	"The layout is invalid — check the JSON structure and try again." : "Layoutet er ugyldigt — kontrollér JSON-strukturen og prøv igen.",
+	"The layout is too large — remove entries and try again." : "Layoutet er for stort — fjern elementer og prøv igen.",
+	"A folder or app entry is invalid — check the names and entries, then try again." : "En mappe- eller app-post er ugyldig — kontrollér navne og elementer og prøv igen.",
+	"The request is incomplete or invalid — check the values and try again." : "Forespørgslen er ufuldstændig eller ugyldig — kontrollér værdierne og prøv igen.",
+	"Log in again to continue." : "Log ind igen for at fortsætte.",
+	"You do not have permission to change these settings." : "Du har ikke tilladelse til at ændre disse indstillinger."
 	}
 );

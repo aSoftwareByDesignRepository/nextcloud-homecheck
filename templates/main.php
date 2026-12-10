@@ -150,7 +150,7 @@ if ($hour >= 22 || $hour < 5) {
 					href="https://nextcloud.software-by-design.de/"
 					target="_blank"
 					rel="noopener noreferrer"
-				><?php p($l->t('More Nextcloud apps from Software by Design')); ?><span class="hidden-visually"> <?php p($l->t('(opens in a new window)')); ?></span></a>
+				><?php p($l->t('More Nextcloud apps from Software by Design')); ?><span class="hidden-visually"> <?php p($l->t('(opens in a new tab)')); ?></span></a>
 			</p>
 		</div>
 	</div>
