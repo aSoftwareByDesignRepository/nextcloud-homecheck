@@ -297,6 +297,19 @@ test.describe('craft transfer', () => {
 			`page horizontal overflow at 375 (scrollW ${fileGeo.docScrollW} > vpW ${fileGeo.vpW})`)
 			.toBeLessThanOrEqual(1)
 
+		// native_file_input_unstyled rendered proof: Chromium exposes the
+		// picker chrome through ::file-selector-button; the pack rule must
+		// paint it as a 44px family button, vertically centred by the host.
+		const pickerChrome = await page.locator('#hmk-transfer-file').evaluate((el) => {
+			const cs = getComputedStyle(el, '::file-selector-button')
+			const host = getComputedStyle(el)
+			return { minH: parseFloat(cs.minHeight), display: host.display, align: host.alignItems, borderW: parseFloat(cs.borderTopWidth) }
+		})
+		expect(pickerChrome.minH, 'file picker button min-height below 44px touch floor').toBeGreaterThanOrEqual(44)
+		expect(pickerChrome.display).toContain('flex')
+		expect(pickerChrome.align).toBe('center')
+		expect(pickerChrome.borderW).toBeGreaterThanOrEqual(1)
+
 		// real preview at 375 → report dialog must be a full-bleed sheet
 		const exp = await authedPost(page, `${BASE}${APP}/api/admin/transfer/export`, { passphrase: PASS })
 		expect(exp.status()).toBe(200)
