@@ -103,6 +103,7 @@ OC.L10N.register(
 	"No folders yet — a new one will be created." : "Henüz klasör yok — yeni bir tane oluşturulacak.",
 	"No hidden apps." : "Gizli uygulama yok.",
 	"No other apps are available for you yet." : "Henüz kullanabileceğin başka uygulama yok.",
+	"Not found." : "Bulunamadı.",
 	"Not now" : "Şimdi değil",
 	"Not set — open HomeCheck to choose" : "Ayarlanmadı — seçmek için HomeCheck'i aç",
 	"OK — a longer passphrase is safer." : "Tamam — daha uzun bir parola daha güvenlidir.",

@@ -103,6 +103,7 @@ OC.L10N.register(
 	"No folders yet — a new one will be created." : "Noch keine Ordner — es wird ein neuer erstellt.",
 	"No hidden apps." : "Keine ausgeblendeten Apps.",
 	"No other apps are available for you yet." : "Es sind noch keine weiteren Apps für Sie verfügbar.",
+	"Not found." : "Nicht gefunden.",
 	"Not now" : "Nicht jetzt",
 	"Not set — open HomeCheck to choose" : "Nicht gesetzt — in HomeCheck festlegen",
 	"OK — a longer passphrase is safer." : "OK — eine längere Passphrase ist sicherer.",

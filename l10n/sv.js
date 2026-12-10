@@ -103,6 +103,7 @@ OC.L10N.register(
 	"No folders yet — a new one will be created." : "Inga mappar än — en ny skapas.",
 	"No hidden apps." : "Inga dolda appar.",
 	"No other apps are available for you yet." : "Inga fler appar är tillgängliga för dig ännu.",
+	"Not found." : "Hittades inte.",
 	"Not now" : "Inte nu",
 	"Not set — open HomeCheck to choose" : "Inte inställt — öppna HomeCheck för att välja",
 	"OK — a longer passphrase is safer." : "OK — en längre lösenfras är säkrare.",

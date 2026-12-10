@@ -103,6 +103,7 @@ OC.L10N.register(
 	"No folders yet — a new one will be created." : "暫無資料夾——將建立一個新資料夾。",
 	"No hidden apps." : "沒有已隱藏的應用。",
 	"No other apps are available for you yet." : "暫無其他可用應用。",
+	"Not found." : "找不到。",
 	"Not now" : "暫不",
 	"Not set — open HomeCheck to choose" : "未設定——請開啟 HomeCheck 選擇",
 	"OK — a longer passphrase is safer." : "好——更長的密碼短語更安全。",

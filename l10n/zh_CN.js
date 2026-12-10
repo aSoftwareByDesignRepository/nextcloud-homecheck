@@ -103,6 +103,7 @@ OC.L10N.register(
 	"No folders yet — a new one will be created." : "暂无文件夹——将创建一个新文件夹。",
 	"No hidden apps." : "没有已隐藏的应用。",
 	"No other apps are available for you yet." : "暂无其他可用应用。",
+	"Not found." : "未找到。",
 	"Not now" : "暂不",
 	"Not set — open HomeCheck to choose" : "未设置——请打开 HomeCheck 选择",
 	"OK — a longer passphrase is safer." : "好——更长的密码短语更安全。",
