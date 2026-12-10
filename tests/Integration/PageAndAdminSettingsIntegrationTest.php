@@ -39,7 +39,7 @@ final class PageAndAdminSettingsIntegrationTest extends TestCase
 		}
 		$users = Server::get(IUserManager::class);
 		$this->uid = 'hmk_page_' . substr(bin2hex(random_bytes(4)), 0, 8);
-		$users->createUser($this->uid, 'TestTest1!');
+		$users->createUser($this->uid, 'Hmk9!' . bin2hex(random_bytes(12)));
 	}
 
 	protected function tearDown(): void

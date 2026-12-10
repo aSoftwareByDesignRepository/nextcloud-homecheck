@@ -40,7 +40,7 @@ final class LayoutServiceIntegrationTest extends TestCase
 		}
 		$users = Server::get(IUserManager::class);
 		$this->uid = 'hmk_it_' . substr(bin2hex(random_bytes(4)), 0, 8);
-		$users->createUser($this->uid, 'TestTest1!');
+		$users->createUser($this->uid, 'Hmk9!' . bin2hex(random_bytes(12)));
 	}
 
 	protected function tearDown(): void
@@ -110,7 +110,7 @@ final class LayoutServiceIntegrationTest extends TestCase
 		$a = $svc->getForUser($this->uid);
 		$users = Server::get(IUserManager::class);
 		$uid2 = $this->uid . '_b';
-		$users->createUser($uid2, 'TestTest1!');
+		$users->createUser($uid2, 'Hmk9!' . bin2hex(random_bytes(12)));
 		try {
 			$b = $svc->getForUser($uid2);
 			$ids = array_map(static fn (array $e) => $e['id'], $a['entries']);
