@@ -78,7 +78,9 @@ class Application extends App implements IBootstrap
 				$c->get(\Psr\Log\LoggerInterface::class),
 			);
 		});
-		$context->registerService(\OCA\HomeCheck\ConfigTransfer\TransferPendingStore::class, fn ($c) => new \OCA\HomeCheck\ConfigTransfer\TransferPendingStore($c->get(\OCP\Files\IRootFolder::class), $c->get(IConfig::class), 'homecheck'));
+		$context->registerService(\OCA\HomeCheck\ConfigTransfer\TransferPendingStore::class, fn ($c) => new \OCA\HomeCheck\ConfigTransfer\TransferPendingStore($c->get(\OCP\Files\IRootFolder::class), $c->get(IConfig::class), 'homecheck',
+			$c->get(\Psr\Log\LoggerInterface::class),
+		));
 		$context->registerService(\OCA\HomeCheck\ConfigTransfer\TransferReceiptStore::class, fn ($c) => new \OCA\HomeCheck\ConfigTransfer\TransferReceiptStore($c->get(IConfig::class), 'homecheck'));
 		$context->registerService(\OCA\HomeCheck\ConfigTransfer\TransferService::class, function ($c): \OCA\HomeCheck\ConfigTransfer\TransferService {
 			return new \OCA\HomeCheck\ConfigTransfer\TransferService(
