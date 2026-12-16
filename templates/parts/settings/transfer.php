@@ -13,6 +13,7 @@
 $isSystemAdmin = !empty($_['isSystemAdmin']);
 $lastReceipt = is_array($_['transferLastReceipt'] ?? null) ? $_['transferLastReceipt'] : null;
 ?>
+<div class="hmk-page-stack">
 <section class="hmk-card hmk-section" aria-labelledby="hmk-xfer-export-h" id="hmk-transfer-export-card">
 	<header class="hmk-section__header">
 		<div>
@@ -120,6 +121,7 @@ $lastReceipt = is_array($_['transferLastReceipt'] ?? null) ? $_['transferLastRec
 		<div id="hmk-transfer-import-status" class="hmk-form-row__hint" role="status" aria-live="polite"></div>
 	</form>
 </section>
+</div>
 
 <dialog id="hmk-transfer-report" class="hmk-dialog hmk-transfer-report" aria-labelledby="hmk-transfer-report-h">
 	<div class="hmk-dialog__body">
