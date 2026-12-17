@@ -5,6 +5,57 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.6 - 2026-12-17
+
+### Fixed
+
+- resync self-contained dropzone focus ring
+- complete and fix Chinese (zh_CN/zh_TW) translations
+- VerifyDeployedTree guard update + DI factory arity fix
+- close owned class-gate residuals
+- catalogue transfer not-found boundary copy
+- satisfy controller DI arity and harden integration fixtures
+- add missing app-side ApiTrait contract for synced TransferApiController
+- drop dead /index.php fallbacks that break subdir installs
+- synchronize pending translation corrections
+- re-sync config-transfer pack against donor wave
+- re-sync config-transfer pack; register n() plural msgids in l10n catalogs
+- heal transfer plural array arity + pluralize receipt counts
+- retire lazy '(s)' plural msgids + resync config-transfer pack
+- heal de/en catalogs and js mirrors
+
+### Added
+
+- transcreate store descriptions + summaries into 13 locales
+- catalog updates + deployed-tree repair gate
+- declare agentExposure none (suite MCP readiness)
+- add Russian (ru) catalog
+
+### Changed
+
+- sync pending worktree changes
+- resync config-transfer
+- commit pending worktree changes
+- resync app-feedback, config-transfer and support-us consumer copies
+- refresh localized app metadata
+- resync config-transfer hidden-input pin
+- resync config-transfer disclosure affordance
+- resync shared engine (apply locks released post-commit, REPLACE wipe in locked window)
+- resync config-transfer dropzone
+- assert rendered file picker chrome sizing
+- re-sync pack drift (config-transfer/license-page/support-us)
+- update transfer-bridge.js
+- add full AGPL-3.0 license text
+- resync shared packs + l10n regeneration
+- commit pending workspace changes (bulk sync)
+- use generic phrasing for suite sibling references
+- rewrite store description and refresh screenshots
+- define --hmk-mono + --hmk-muted-on-tint tokens
+- normalize catalog key order to en.json across all locales
+- re-sync shared packs (config-transfer, view-components) + l10n catalog regen
+- dedup ru NPLURALS roster key + self-lint
+- re-sync config-transfer pack + test-harness fixes
+
 ## 1.1.5 - 2026-11-13
 
 ### Fixed
