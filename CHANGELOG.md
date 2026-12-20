@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.7 - 2026-12-20
+
+### Fixed
+
+- Release packaging: bundled runtime assets (`js/vendor`, `css/vendor`, public docs) are no longer dropped from the archive; the build now fails if any runtime file is missing.
+
+### Changed
+
+- l10n: add missing app name metadata for pt, tr, zh_CN, zh_TW
+- resync contract test (architecture-tolerant shell asset check)
+
 ## 1.1.6 - 2026-12-17
 
 ### Fixed
