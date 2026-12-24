@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n > 1);",
 	"translations": {
 		"%n rows": "%n lignes",
 		"%n settings": "%n paramètres",
@@ -52,6 +53,7 @@
 			"Avertissement : 1 ligne sera définitivement supprimée, puis les données du fichier seront chargées.",
 			"Avertissement : %n lignes seront définitivement supprimées, puis les données du fichier seront chargées."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Un dossier ou une entrée d’application est invalide — vérifiez les noms et les éléments puis réessayez.",
 		"A pre-flight check failed — see the report for details.": "Une vérification préalable a échoué — voir le rapport pour les détails.",
 		"A transfer started by %s is already running.": "Un transfert lancé par %s est déjà en cours.",
 		"add and update; nothing is deleted": "ajouter et mettre à jour ; rien n’est supprimé",
@@ -116,10 +118,13 @@
 		"Import failed — nothing was changed.": "Échec de l’import — rien n’a été modifié.",
 		"Import preview": "Aperçu de l’import",
 		"Instance-bound columns left empty": "Colonnes liées à l’instance laissées vides",
+		"Internal error": "Erreur interne",
 		"Invalid JSON — fix the syntax, then save again": "JSON non valide — corrige la syntaxe, puis enregistre à nouveau",
 		"kept as-is": "conservé tel quel",
 		"Last transfer": "Dernier transfert",
+		"Layout was updated elsewhere — reload and try again": "La disposition a été modifiée ailleurs — rechargez puis réessayez",
 		"Loading…": "Chargement…",
+		"Log in again to continue.": "Connecte-toi de nouveau pour continuer.",
 		"Make HomeCheck your start page after login?": "Utiliser HomeCheck comme page d'accueil après connexion ?",
 		"make identical to the file; prod-only rows are deleted": "rendre identique au fichier ; les lignes propres à la prod sont supprimées",
 		"Merge": "Fusionner",
@@ -187,7 +192,10 @@
 		"Strong passphrase.": "Phrase secrète robuste.",
 		"Suggest an improvement": "Proposer une amélioration",
 		"Tap a pane to open an app.": "Touche un panneau pour ouvrir une app.",
+		"The layout is invalid — check the JSON structure and try again.": "La disposition est invalide — vérifiez la structure JSON puis réessayez.",
+		"The layout is too large — remove entries and try again.": "La disposition est trop volumineuse — supprimez des éléments puis réessayez.",
 		"The preview expired — pick the file and enter the passphrase again.": "L’aperçu a expiré — choisissez le fichier et saisissez la phrase secrète à nouveau.",
+		"The request is incomplete or invalid — check the values and try again.": "La requête est incomplète ou invalide — vérifiez les valeurs puis réessayez.",
 		"This app link is not safe to open": "Ce lien d'app n'est pas sûr à ouvrir",
 		"This file is older than the last import on this instance.": "Ce fichier est plus ancien que le dernier import sur cette instance.",
 		"This file was exported from a newer app version. Update this app first.": "Ce fichier a été exporté depuis une version plus récente de l’app. Mettez d’abord l’app à jour.",
@@ -217,15 +225,8 @@
 		"Writing data": "Écriture des données",
 		"Writing settings": "Écriture des paramètres",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Tu peux fermer ceci — le résultat est enregistré et affiché sous « Dernier transfert ».",
+		"You do not have permission to change these settings.": "Tu n’as pas l’autorisation de modifier ces paramètres.",
 		"You do not have the rights for this action.": "Tu n’as pas les droits pour cette action.",
-		"Your apps": "Tes apps",
-		"Internal error": "Erreur interne",
-		"Layout was updated elsewhere — reload and try again": "La disposition a été modifiée ailleurs — rechargez puis réessayez",
-		"The layout is invalid — check the JSON structure and try again.": "La disposition est invalide — vérifiez la structure JSON puis réessayez.",
-		"The layout is too large — remove entries and try again.": "La disposition est trop volumineuse — supprimez des éléments puis réessayez.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "Un dossier ou une entrée d’application est invalide — vérifiez les noms et les éléments puis réessayez.",
-		"The request is incomplete or invalid — check the values and try again.": "La requête est incomplète ou invalide — vérifiez les valeurs puis réessayez.",
-		"Log in again to continue.": "Connecte-toi de nouveau pour continuer.",
-		"You do not have permission to change these settings.": "Tu n’as pas l’autorisation de modifier ces paramètres."
+		"Your apps": "Tes apps"
 	}
 }

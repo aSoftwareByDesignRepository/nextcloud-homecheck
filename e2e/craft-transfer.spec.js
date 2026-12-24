@@ -282,33 +282,30 @@ test.describe('craft transfer', () => {
 		await page.waitForTimeout(600)
 		await shot(page, 'hmk-admin-transfer-light-375')
 
-		// File-input specificity (pack sync): NC core pins input[type=file]
-		// to width:auto and the intrinsic ~320px min-size overflows narrow
-		// sheets — the pack rule must land the declared 100% column width.
-		const fileGeo = await page.locator('#hmk-transfer-file').evaluate((el) => {
+		// Canonical file-drop recipe: the real input is intentionally clipped
+		// to 1px while the visible dropzone owns the form-row width. Assert the
+		// painted control users actually see, plus the hidden-input contract
+		// that keeps setInputFiles/label activation working.
+		const fileGeo = await page.locator('#hmk-transfer-dropzone').evaluate((el) => {
 			const r = el.getBoundingClientRect()
 			const row = el.closest('.hmk-form-row') || el.parentElement
 			const rr = row.getBoundingClientRect()
-			return { w: r.width, rowW: rr.width, docScrollW: document.documentElement.scrollWidth, vpW: window.innerWidth }
+			return { w: r.width, h: r.height, rowW: rr.width, docScrollW: document.documentElement.scrollWidth, vpW: window.innerWidth }
 		})
-		expect(fileGeo.w, `file input ${Math.round(fileGeo.w)}px not pinned to form-row width ${Math.round(fileGeo.rowW)}px — width:auto pin leaked`)
+		expect(fileGeo.w, `dropzone ${Math.round(fileGeo.w)}px not pinned to form-row width ${Math.round(fileGeo.rowW)}px`)
 			.toBeGreaterThanOrEqual(fileGeo.rowW - 1)
+		expect(fileGeo.h, 'dropzone touch target height').toBeGreaterThanOrEqual(44)
+		const hiddenInput = await page.locator('#hmk-transfer-file').evaluate((el) => {
+			const r = el.getBoundingClientRect()
+			const cs = getComputedStyle(el)
+			return { w: r.width, h: r.height, position: cs.position, clipPath: cs.clipPath }
+		})
+		expect(hiddenInput.w).toBeLessThanOrEqual(1)
+		expect(hiddenInput.h).toBeLessThanOrEqual(1)
+		expect(hiddenInput.position).toBe('absolute')
 		expect(fileGeo.docScrollW - fileGeo.vpW,
 			`page horizontal overflow at 375 (scrollW ${fileGeo.docScrollW} > vpW ${fileGeo.vpW})`)
 			.toBeLessThanOrEqual(1)
-
-		// native_file_input_unstyled rendered proof: Chromium exposes the
-		// picker chrome through ::file-selector-button; the pack rule must
-		// paint it as a 44px family button, vertically centred by the host.
-		const pickerChrome = await page.locator('#hmk-transfer-file').evaluate((el) => {
-			const cs = getComputedStyle(el, '::file-selector-button')
-			const host = getComputedStyle(el)
-			return { minH: parseFloat(cs.minHeight), display: host.display, align: host.alignItems, borderW: parseFloat(cs.borderTopWidth) }
-		})
-		expect(pickerChrome.minH, 'file picker button min-height below 44px touch floor').toBeGreaterThanOrEqual(44)
-		expect(pickerChrome.display).toContain('flex')
-		expect(pickerChrome.align).toBe('center')
-		expect(pickerChrome.borderW).toBeGreaterThanOrEqual(1)
 
 		// real preview at 375 → report dialog must be a full-bleed sheet
 		const exp = await authedPost(page, `${BASE}${APP}/api/admin/transfer/export`, { passphrase: PASS })
@@ -327,13 +324,13 @@ test.describe('craft transfer', () => {
 		await shot(page, 'hmk-admin-transfer-report-dialog-light-375')
 		await page.locator('#hmk-transfer-cancel').click()
 
-		// 320px: mode radio labels and the file input must not clip mid-word
+		// 320px: mode radio labels and the visible dropzone must not clip mid-word
 		await page.setViewportSize({ width: 320, height: 700 })
 		await page.waitForTimeout(400)
 		for (const sel of [
 			'#hmk-transfer-import-form input[name="mode"][value="merge"]',
 			'#hmk-transfer-import-form input[name="mode"][value="replace"]',
-			'#hmk-transfer-file',
+			'#hmk-transfer-dropzone',
 		]) {
 			const clip = await page.locator(sel).evaluate((el) => {
 				const host = el.closest('label') || el
@@ -343,6 +340,8 @@ test.describe('craft transfer', () => {
 				`${sel}: ${clip.scrollW - clip.clientW}px clipped mid-word at 320px`)
 				.toBeLessThanOrEqual(1)
 		}
+		const fileInputBox = await page.locator('#hmk-transfer-file').boundingBox()
+		expect(fileInputBox && fileInputBox.width <= 2, 'file input stays visually hidden').toBeTruthy()
 		await shot(page, 'hmk-admin-transfer-light-320')
 
 		// dead_platform_toast_api at narrow width: a failed preview must paint

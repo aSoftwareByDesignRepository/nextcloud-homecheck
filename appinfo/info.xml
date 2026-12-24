@@ -21,6 +21,7 @@
 	<summary lang="ru">Личная стартовая страница приложений: плитки, папки и порядок верхней панели</summary>
 	<summary lang="zh-hans">个人主页：面板、文件夹与顶栏顺序</summary>
 	<summary lang="zh-hant">你在 Nextcloud 的個人首頁：可以排列的面板、資料夾與頂欄順序。</summary>
+	<summary lang="pt-br">Organize os aplicativos do Nextcloud numa página inicial pessoal, com painéis, pastas e a ordem que quiser na barra superior</summary>
 	<description><![CDATA[
 # HomeCheck: your apps, arranged your way
 
@@ -321,6 +322,7 @@ Transforme le menu des applis Nextcloud en accueil personnel : les applis que tu
 
 **Application web AGPL gratuite.**
 	]]></description>
+	<description lang="pt-br"><![CDATA[O HomeCheck cria uma página inicial pessoal para os aplicativos que cada pessoa usa no Nextcloud. Você agrupa aplicativos em pastas, distribui os grupos em painéis e define a ordem dos itens na barra superior. Os administradores podem preparar um layout padrão para contas novas. As mudanças ficam restritas à sua própria navegação e não afetam os aplicativos em si. AGPL-3.0-or-later.]]></description>
 
 	<version>1.1.7</version>
 	<licence>agpl</licence>
@@ -341,23 +343,6 @@ Transforme le menu des applis Nextcloud en accueil personnel : les applis que tu
 		<php min-version="8.2" max-version="8.5"/>
 		<nextcloud min-version="32" max-version="35"/>
 	</dependencies>
-	<navigations>
-		<navigation>
-			<name>HomeCheck</name>
-			<route>homecheck.page.index</route>
-			<icon>app.svg</icon>
-			<order>2</order>
-			<type>link</type>
-		</navigation>
-	</navigations>
-	<settings>
-		<admin>OCA\HomeCheck\Settings\AdminSettings</admin>
-	</settings>
-	<commands>
-		<command>OCA\HomeCheck\Command\ConfigExportCommand</command>
-		<command>OCA\HomeCheck\Command\ConfigImportCommand</command>
-		<command>OCA\HomeCheck\Command\ConfigReconcileCommand</command>
-	</commands>
 	<repair-steps>
 		<pre-migration>
 			<step>OCA\HomeCheck\Repair\VerifyDeployedTree</step>
@@ -367,4 +352,21 @@ Transforme le menu des applis Nextcloud en accueil personnel : les applis que tu
 			<step>OCA\HomeCheck\Repair\UninstallCleanup</step>
 		</uninstall>
 	</repair-steps>
-</info>
+<commands>
+		<command>OCA\HomeCheck\Command\ConfigExportCommand</command>
+		<command>OCA\HomeCheck\Command\ConfigImportCommand</command>
+		<command>OCA\HomeCheck\Command\ConfigReconcileCommand</command>
+	</commands>
+	<settings>
+		<admin>OCA\HomeCheck\Settings\AdminSettings</admin>
+	</settings>
+	<navigations>
+		<navigation>
+			<name>HomeCheck</name>
+			<route>homecheck.page.index</route>
+			<icon>app.svg</icon>
+			<order>2</order>
+			<type>link</type>
+		</navigation>
+	</navigations>
+	</info>

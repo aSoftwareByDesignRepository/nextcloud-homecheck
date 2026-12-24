@@ -42,6 +42,7 @@
 		"_Warning: 1 row will be permanently deleted, then the file data is loaded._::_Warning: %n rows will be permanently deleted, then the file data is loaded._": [
 			"警告：%n 行将被永久删除，然后加载文件数据。"
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "文件夹或应用程序条目无效 — 请检查名称和条目，然后重试。",
 		"A pre-flight check failed — see the report for details.": "预检失败——详见报告。",
 		"A transfer started by %s is already running.": "由 %s 发起的传输已在运行中。",
 		"add and update; nothing is deleted": "添加并更新；不删除任何内容",
@@ -106,10 +107,13 @@
 		"Import failed — nothing was changed.": "导入失败——未做任何更改。",
 		"Import preview": "导入预览",
 		"Instance-bound columns left empty": "实例绑定列留空",
+		"Internal error": "内部错误",
 		"Invalid JSON — fix the syntax, then save again": "JSON 无效——请修正语法后重新保存",
 		"kept as-is": "保持原样",
 		"Last transfer": "上次传输",
+		"Layout was updated elsewhere — reload and try again": "布局已在其他地方更新 — 请重新加载并重试",
 		"Loading…": "正在加载……",
+		"Log in again to continue.": "请重新登录以继续。",
 		"Make HomeCheck your start page after login?": "将 HomeCheck 设为登录后的起始页？",
 		"make identical to the file; prod-only rows are deleted": "与文件完全一致；仅生产端存在的行将被删除",
 		"Merge": "合并",
@@ -177,7 +181,10 @@
 		"Strong passphrase.": "强密码短语。",
 		"Suggest an improvement": "提出改进建议",
 		"Tap a pane to open an app.": "点击窗格打开应用。",
+		"The layout is invalid — check the JSON structure and try again.": "布局无效 — 请检查 JSON 结构，然后重试。",
+		"The layout is too large — remove entries and try again.": "布局过大——请移除条目，然后重试。",
 		"The preview expired — pick the file and enter the passphrase again.": "预览已过期——请重新选择文件并输入密码短语。",
+		"The request is incomplete or invalid — check the values and try again.": "请求不完整或无效——请检查值，然后重试。",
 		"This app link is not safe to open": "此应用链接不安全，无法打开",
 		"This file is older than the last import on this instance.": "此文件早于此实例的上次导入。",
 		"This file was exported from a newer app version. Update this app first.": "此文件由更新版本的应用导出。请先更新本应用。",
@@ -207,15 +214,8 @@
 		"Writing data": "正在写入数据",
 		"Writing settings": "正在写入设置",
 		"You can close this — the result is saved and shown under “Last transfer”.": "您可以关闭此页——结果已保存并显示在“上次传输”下。",
+		"You do not have permission to change these settings.": "您没有权限更改这些设置。",
 		"You do not have the rights for this action.": "您没有此操作的权限。",
-		"Your apps": "您的应用",
-		"Internal error": "内部错误",
-		"Layout was updated elsewhere — reload and try again": "布局已在其他地方更新 — 请重新加载并重试",
-		"The layout is invalid — check the JSON structure and try again.": "布局无效 — 请检查 JSON 结构，然后重试。",
-		"The layout is too large — remove entries and try again.": "布局过大——请移除条目，然后重试。",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "文件夹或应用程序条目无效 — 请检查名称和条目，然后重试。",
-		"The request is incomplete or invalid — check the values and try again.": "请求不完整或无效——请检查值，然后重试。",
-		"Log in again to continue.": "请重新登录以继续。",
-		"You do not have permission to change these settings.": "您没有权限更改这些设置。"
+		"Your apps": "您的应用"
 	}
 }

@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n > 1);",
 	"translations": {
 		"%n rows": "%n linhas",
 		"%n settings": "%n configurações",
@@ -52,6 +53,7 @@
 			"Aviso: 1 linha será excluída permanentemente e, em seguida, os dados do arquivo serão carregados.",
 			"Aviso: %n linhas serão excluídas permanentemente e, em seguida, os dados do arquivo serão carregados."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Uma pasta ou entrada de aplicativo é inválida — verifique nomes e itens e tente novamente.",
 		"A pre-flight check failed — see the report for details.": "Uma verificação prévia falhou — consulte o relatório para detalhes.",
 		"A transfer started by %s is already running.": "Já há uma transferência iniciada por %s em execução.",
 		"add and update; nothing is deleted": "adicionar e atualizar; nada é excluído",
@@ -116,10 +118,13 @@
 		"Import failed — nothing was changed.": "A importação falhou — nada foi alterado.",
 		"Import preview": "Pré-visualização da importação",
 		"Instance-bound columns left empty": "Colunas ligadas à instância deixadas vazias",
+		"Internal error": "Erro interno",
 		"Invalid JSON — fix the syntax, then save again": "JSON inválido — corrija a sintaxe e salve novamente",
 		"kept as-is": "mantido como está",
 		"Last transfer": "Última transferência",
+		"Layout was updated elsewhere — reload and try again": "O layout foi alterado em outro lugar — recarregue e tente novamente",
 		"Loading…": "Carregando…",
+		"Log in again to continue.": "Entre novamente para continuar.",
 		"Make HomeCheck your start page after login?": "Usar o HomeCheck como página inicial após o login?",
 		"make identical to the file; prod-only rows are deleted": "igualar ao arquivo; as linhas existentes apenas em prod são excluídas",
 		"Merge": "Mesclar",
@@ -187,7 +192,10 @@
 		"Strong passphrase.": "Senha longa forte.",
 		"Suggest an improvement": "Sugerir uma melhoria",
 		"Tap a pane to open an app.": "Toque em um painel para abrir um app.",
+		"The layout is invalid — check the JSON structure and try again.": "O layout é inválido — verifique a estrutura JSON e tente novamente.",
+		"The layout is too large — remove entries and try again.": "O layout é grande demais — remova itens e tente novamente.",
 		"The preview expired — pick the file and enter the passphrase again.": "A pré-visualização expirou — escolha o arquivo e digite a senha longa novamente.",
+		"The request is incomplete or invalid — check the values and try again.": "A solicitação está incompleta ou é inválida — verifique os valores e tente novamente.",
 		"This app link is not safe to open": "Este link do app não é seguro para abrir",
 		"This file is older than the last import on this instance.": "Este arquivo é mais antigo que a última importação nesta instância.",
 		"This file was exported from a newer app version. Update this app first.": "Este arquivo foi exportado de uma versão mais recente do app. Atualize o app primeiro.",
@@ -217,15 +225,8 @@
 		"Writing data": "Gravando dados",
 		"Writing settings": "Gravando configurações",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Você pode fechar isto — o resultado é salvo e mostrado em “Última transferência”.",
+		"You do not have permission to change these settings.": "Você não tem permissão para alterar estas configurações.",
 		"You do not have the rights for this action.": "Você não tem permissões para esta ação.",
-		"Your apps": "Seus apps",
-		"Internal error": "Erro interno",
-		"Layout was updated elsewhere — reload and try again": "O layout foi alterado em outro lugar — recarregue e tente novamente",
-		"The layout is invalid — check the JSON structure and try again.": "O layout é inválido — verifique a estrutura JSON e tente novamente.",
-		"The layout is too large — remove entries and try again.": "O layout é grande demais — remova itens e tente novamente.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "Uma pasta ou entrada de aplicativo é inválida — verifique nomes e itens e tente novamente.",
-		"The request is incomplete or invalid — check the values and try again.": "A solicitação está incompleta ou é inválida — verifique os valores e tente novamente.",
-		"Log in again to continue.": "Entre novamente para continuar.",
-		"You do not have permission to change these settings.": "Você não tem permissão para alterar estas configurações."
+		"Your apps": "Seus apps"
 	}
 }

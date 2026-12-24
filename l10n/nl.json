@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n != 1);",
 	"translations": {
 		"%n rows": "%n rijen",
 		"%n settings": "%n instellingen",
@@ -52,6 +53,7 @@
 			"Waarschuwing: 1 rij wordt definitief verwijderd, daarna worden de bestandsgegevens geladen.",
 			"Waarschuwing: %n rijen worden definitief verwijderd, daarna worden de bestandsgegevens geladen."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Een map- of app-item is ongeldig — controleer namen en items en probeer opnieuw.",
 		"A pre-flight check failed — see the report for details.": "Een pre-flightcontrole is mislukt — zie het rapport voor details.",
 		"A transfer started by %s is already running.": "Er loopt al een door %s gestarte overdracht.",
 		"add and update; nothing is deleted": "toevoegen en bijwerken; niets wordt verwijderd",
@@ -116,10 +118,13 @@
 		"Import failed — nothing was changed.": "Import mislukt — er is niets gewijzigd.",
 		"Import preview": "Importvoorbeeld",
 		"Instance-bound columns left empty": "Instantiegebonden kolommen blijven leeg",
+		"Internal error": "Interne fout",
 		"Invalid JSON — fix the syntax, then save again": "Ongeldige JSON — herstel de syntaxis en sla opnieuw op",
 		"kept as-is": "ongewijzigd behouden",
 		"Last transfer": "Laatste overdracht",
+		"Layout was updated elsewhere — reload and try again": "De indeling is elders gewijzigd — vernieuw en probeer opnieuw",
 		"Loading…": "Laden…",
+		"Log in again to continue.": "Log opnieuw in om door te gaan.",
 		"Make HomeCheck your start page after login?": "HomeCheck als startpagina na inloggen?",
 		"make identical to the file; prod-only rows are deleted": "identiek aan het bestand maken; alleen-prod-rijen worden verwijderd",
 		"Merge": "Samenvoegen",
@@ -187,7 +192,10 @@
 		"Strong passphrase.": "Sterke wachtwoordzin.",
 		"Suggest an improvement": "Verbetering voorstellen",
 		"Tap a pane to open an app.": "Tik op een paneel om een app te openen.",
+		"The layout is invalid — check the JSON structure and try again.": "De indeling is ongeldig — controleer de JSON-structuur en probeer opnieuw.",
+		"The layout is too large — remove entries and try again.": "De indeling is te groot — verwijder items en probeer opnieuw.",
 		"The preview expired — pick the file and enter the passphrase again.": "Het voorbeeld is verlopen — kies het bestand en voer de wachtwoordzin opnieuw in.",
+		"The request is incomplete or invalid — check the values and try again.": "De aanvraag is onvolledig of ongeldig — controleer de waarden en probeer opnieuw.",
 		"This app link is not safe to open": "Deze app-link is niet veilig om te openen",
 		"This file is older than the last import on this instance.": "Dit bestand is ouder dan de laatste import op deze instantie.",
 		"This file was exported from a newer app version. Update this app first.": "Dit bestand is geëxporteerd uit een nieuwere app-versie. Werk de app eerst bij.",
@@ -217,15 +225,8 @@
 		"Writing data": "Gegevens worden geschreven",
 		"Writing settings": "Instellingen worden geschreven",
 		"You can close this — the result is saved and shown under “Last transfer”.": "U kunt dit sluiten — het resultaat wordt opgeslagen en getoond onder “Laatste overdracht”.",
+		"You do not have permission to change these settings.": "Je hebt geen toestemming om deze instellingen te wijzigen.",
 		"You do not have the rights for this action.": "U heeft geen rechten voor deze actie.",
-		"Your apps": "Jouw apps",
-		"Internal error": "Interne fout",
-		"Layout was updated elsewhere — reload and try again": "De indeling is elders gewijzigd — vernieuw en probeer opnieuw",
-		"The layout is invalid — check the JSON structure and try again.": "De indeling is ongeldig — controleer de JSON-structuur en probeer opnieuw.",
-		"The layout is too large — remove entries and try again.": "De indeling is te groot — verwijder items en probeer opnieuw.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "Een map- of app-item is ongeldig — controleer namen en items en probeer opnieuw.",
-		"The request is incomplete or invalid — check the values and try again.": "De aanvraag is onvolledig of ongeldig — controleer de waarden en probeer opnieuw.",
-		"Log in again to continue.": "Log opnieuw in om door te gaan.",
-		"You do not have permission to change these settings.": "Je hebt geen toestemming om deze instellingen te wijzigen."
+		"Your apps": "Jouw apps"
 	}
 }

@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n != 1);",
 	"translations": {
 		"%n rows": "%n rader",
 		"%n settings": "%n innstillinger",
@@ -52,6 +53,7 @@
 			"Advarsel: 1 rad slettes permanent, deretter lastes fildataene inn.",
 			"Advarsel: %n rader slettes permanent, deretter lastes fildataene inn."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "En mappe- eller app-post er ugyldig — kontroller navn og elementer og prøv igjen.",
 		"A pre-flight check failed — see the report for details.": "En før-sjekk mislyktes — se rapporten for detaljer.",
 		"A transfer started by %s is already running.": "En overføring startet av %s kjører allerede.",
 		"add and update; nothing is deleted": "legg til og oppdater; ingenting slettes",
@@ -116,10 +118,13 @@
 		"Import failed — nothing was changed.": "Import mislyktes — ingenting ble endret.",
 		"Import preview": "Forhåndsvisning av import",
 		"Instance-bound columns left empty": "Instansbundne kolonner står tomme",
+		"Internal error": "Intern feil",
 		"Invalid JSON — fix the syntax, then save again": "Ugyldig JSON — rett syntaksen, og lagre på nytt",
 		"kept as-is": "bevart som det var",
 		"Last transfer": "Siste overføring",
+		"Layout was updated elsewhere — reload and try again": "Oppsettet ble endret et annet sted — last inn på nytt og prøv igjen",
 		"Loading…": "Laster…",
+		"Log in again to continue.": "Logg inn igjen for å fortsette.",
 		"Make HomeCheck your start page after login?": "Vil du bruke HomeCheck som startside etter innlogging?",
 		"make identical to the file; prod-only rows are deleted": "gjør identisk med filen; rader som bare finnes i prod slettes",
 		"Merge": "Slå sammen",
@@ -187,7 +192,10 @@
 		"Strong passphrase.": "Sterk passordfrase.",
 		"Suggest an improvement": "Foreslå en forbedring",
 		"Tap a pane to open an app.": "Trykk på et panel for å åpne en app.",
+		"The layout is invalid — check the JSON structure and try again.": "Oppsettet er ugyldig — kontroller JSON-strukturen og prøv igjen.",
+		"The layout is too large — remove entries and try again.": "Oppsettet er for stort — fjern elementer og prøv igjen.",
 		"The preview expired — pick the file and enter the passphrase again.": "Forhåndsvisningen utløp — velg filen og skriv inn passordfrasen igjen.",
+		"The request is incomplete or invalid — check the values and try again.": "Forespørselen er ufullstendig eller ugyldig — kontroller verdiene og prøv igjen.",
 		"This app link is not safe to open": "Denne applenken er ikke trygg å åpne",
 		"This file is older than the last import on this instance.": "Denne filen er eldre enn siste import på denne instansen.",
 		"This file was exported from a newer app version. Update this app first.": "Filen ble eksportert fra en nyere app-versjon. Oppdater appen først.",
@@ -217,15 +225,8 @@
 		"Writing data": "Skriver data",
 		"Writing settings": "Skriver innstillinger",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Du kan lukke dette — resultatet lagres og vises under “Siste overføring”.",
+		"You do not have permission to change these settings.": "Du har ikke tillatelse til å endre disse innstillingene.",
 		"You do not have the rights for this action.": "Du har ikke rettigheter for denne handlingen.",
-		"Your apps": "Dine apper",
-		"Internal error": "Intern feil",
-		"Layout was updated elsewhere — reload and try again": "Oppsettet ble endret et annet sted — last inn på nytt og prøv igjen",
-		"The layout is invalid — check the JSON structure and try again.": "Oppsettet er ugyldig — kontroller JSON-strukturen og prøv igjen.",
-		"The layout is too large — remove entries and try again.": "Oppsettet er for stort — fjern elementer og prøv igjen.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "En mappe- eller app-post er ugyldig — kontroller navn og elementer og prøv igjen.",
-		"The request is incomplete or invalid — check the values and try again.": "Forespørselen er ufullstendig eller ugyldig — kontroller verdiene og prøv igjen.",
-		"Log in again to continue.": "Logg inn igjen for å fortsette.",
-		"You do not have permission to change these settings.": "Du har ikke tillatelse til å endre disse innstillingene."
+		"Your apps": "Dine apper"
 	}
 }

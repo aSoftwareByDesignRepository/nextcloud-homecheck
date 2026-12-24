@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n != 1);",
 	"translations": {
 		"%n rows": "%n rader",
 		"%n settings": "%n inställningar",
@@ -52,6 +53,7 @@
 			"Varning: 1 rad raderas permanent, sedan läses filens data in.",
 			"Varning: %n rader raderas permanent, sedan läses filens data in."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "En mapp- eller app-post är ogiltig — kontrollera namn och poster och försök igen.",
 		"A pre-flight check failed — see the report for details.": "En förkontroll misslyckades — se rapporten för detaljer.",
 		"A transfer started by %s is already running.": "En överföring som startades av %s körs redan.",
 		"add and update; nothing is deleted": "lägg till och uppdatera; inget raderas",
@@ -116,10 +118,13 @@
 		"Import failed — nothing was changed.": "Importen misslyckades — inget ändrades.",
 		"Import preview": "Förhandsgranskning av import",
 		"Instance-bound columns left empty": "Instansbundna kolumner lämnas tomma",
+		"Internal error": "Internt fel",
 		"Invalid JSON — fix the syntax, then save again": "Ogiltig JSON — rätta syntaxen och spara igen",
 		"kept as-is": "behölls som det var",
 		"Last transfer": "Senaste överföring",
+		"Layout was updated elsewhere — reload and try again": "Layouten ändrades någon annanstans — ladda om och försök igen",
 		"Loading…": "Laddar…",
+		"Log in again to continue.": "Logga in igen för att fortsätta.",
 		"Make HomeCheck your start page after login?": "Vill du använda HomeCheck som startsida efter inloggning?",
 		"make identical to the file; prod-only rows are deleted": "gör identisk med filen; rader som bara finns i prod raderas",
 		"Merge": "Slå samman",
@@ -187,7 +192,10 @@
 		"Strong passphrase.": "Stark lösenfras.",
 		"Suggest an improvement": "Föreslå en förbättring",
 		"Tap a pane to open an app.": "Tryck på en panel för att öppna en app.",
+		"The layout is invalid — check the JSON structure and try again.": "Layouten är ogiltig — kontrollera JSON-strukturen och försök igen.",
+		"The layout is too large — remove entries and try again.": "Layouten är för stor — ta bort poster och försök igen.",
 		"The preview expired — pick the file and enter the passphrase again.": "Förhandsvisningen har gått ut — välj filen och ange lösenfrasen igen.",
+		"The request is incomplete or invalid — check the values and try again.": "Begäran är ofullständig eller ogiltig — kontrollera värdena och försök igen.",
 		"This app link is not safe to open": "Den här applänken är inte säker att öppna",
 		"This file is older than the last import on this instance.": "Den här filen är äldre än den senaste importen på den här instansen.",
 		"This file was exported from a newer app version. Update this app first.": "Filen exporterades från en nyare app-version. Uppdatera appen först.",
@@ -217,15 +225,8 @@
 		"Writing data": "Skriver data",
 		"Writing settings": "Skriver inställningar",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Du kan stänga det här — resultatet sparas och visas under “Senaste överföring”.",
+		"You do not have permission to change these settings.": "Du har inte behörighet att ändra dessa inställningar.",
 		"You do not have the rights for this action.": "Du har inte behörighet för den här åtgärden.",
-		"Your apps": "Dina appar",
-		"Internal error": "Internt fel",
-		"Layout was updated elsewhere — reload and try again": "Layouten ändrades någon annanstans — ladda om och försök igen",
-		"The layout is invalid — check the JSON structure and try again.": "Layouten är ogiltig — kontrollera JSON-strukturen och försök igen.",
-		"The layout is too large — remove entries and try again.": "Layouten är för stor — ta bort poster och försök igen.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "En mapp- eller app-post är ogiltig — kontrollera namn och poster och försök igen.",
-		"The request is incomplete or invalid — check the values and try again.": "Begäran är ofullständig eller ogiltig — kontrollera värdena och försök igen.",
-		"Log in again to continue.": "Logga in igen för att fortsätta.",
-		"You do not have permission to change these settings.": "Du har inte behörighet att ändra dessa inställningar."
+		"Your apps": "Dina appar"
 	}
 }

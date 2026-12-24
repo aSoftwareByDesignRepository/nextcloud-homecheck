@@ -1,5 +1,6 @@
 {
 	"name": "homecheck",
+	"pluralForm": "nplurals=2; plural=(n != 1);",
 	"translations": {
 		"%n rows": "%n Zeilen",
 		"%n settings": "%n Einstellungen",

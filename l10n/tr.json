@@ -41,6 +41,7 @@
 		"_Warning: 1 row will be permanently deleted, then the file data is loaded._::_Warning: %n rows will be permanently deleted, then the file data is loaded._": [
 			"Uyarı: %n satır kalıcı olarak silinecek, ardından dosya verileri yüklenecek."
 		],
+		"A folder or app entry is invalid — check the names and entries, then try again.": "Bir klasör veya uygulama girdisi geçersiz — adları ve öğeleri kontrol edip tekrar deneyin.",
 		"A pre-flight check failed — see the report for details.": "Ön kontrol başarısız oldu — ayrıntılar için rapora bakın.",
 		"A transfer started by %s is already running.": "%s tarafından başlatılan bir aktarım zaten çalışıyor.",
 		"add and update; nothing is deleted": "ekle ve güncelle; hiçbir şey silinmez",
@@ -105,10 +106,13 @@
 		"Import failed — nothing was changed.": "İçe aktarma başarısız — hiçbir şey değiştirilmedi.",
 		"Import preview": "İçe aktarma önizlemesi",
 		"Instance-bound columns left empty": "Ortama bağlı sütunlar boş bırakılır",
+		"Internal error": "Dahili hata",
 		"Invalid JSON — fix the syntax, then save again": "Geçersiz JSON — sözdizimini düzelt, sonra yeniden kaydet",
 		"kept as-is": "olduğu gibi tutuldu",
 		"Last transfer": "Son aktarım",
+		"Layout was updated elsewhere — reload and try again": "Düzen başka bir yerde değiştirildi — yeniden yükleyip tekrar deneyin",
 		"Loading…": "Yükleniyor…",
+		"Log in again to continue.": "Devam etmek için yeniden giriş yapın.",
 		"Make HomeCheck your start page after login?": "Oturum açtıktan sonra HomeCheck başlangıç sayfan olsun mu?",
 		"make identical to the file; prod-only rows are deleted": "dosyayla aynı yap; yalnızca üretimde olan satırlar silinir",
 		"Merge": "Birleştir",
@@ -176,7 +180,10 @@
 		"Strong passphrase.": "Güçlü parola.",
 		"Suggest an improvement": "İyileştirme öner",
 		"Tap a pane to open an app.": "Bir uygulama açmak için kutucuğa dokun.",
+		"The layout is invalid — check the JSON structure and try again.": "Düzen geçersiz — JSON yapısını kontrol edip tekrar deneyin.",
+		"The layout is too large — remove entries and try again.": "Düzen çok büyük — öğeleri kaldırıp tekrar deneyin.",
 		"The preview expired — pick the file and enter the passphrase again.": "Önizlemenin süresi doldu — dosyayı seçin ve parolayı yeniden girin.",
+		"The request is incomplete or invalid — check the values and try again.": "İstek eksik veya geçersiz — değerleri kontrol edip tekrar deneyin.",
 		"This app link is not safe to open": "Bu uygulama bağlantısını açmak güvenli değil",
 		"This file is older than the last import on this instance.": "Bu dosya, bu ortamdaki son içe aktarmadan daha eski.",
 		"This file was exported from a newer app version. Update this app first.": "Bu dosya daha yeni bir uygulama sürümünden dışa aktarıldı. Önce uygulamayı güncelleyin.",
@@ -206,16 +213,9 @@
 		"Writing data": "Veriler yazılıyor",
 		"Writing settings": "Ayarlar yazılıyor",
 		"You can close this — the result is saved and shown under “Last transfer”.": "Bunu kapatabilirsiniz — sonuç kaydedilir ve “Son aktarım” altında gösterilir.",
+		"You do not have permission to change these settings.": "Bu ayarları değiştirme izniniz yok.",
 		"You do not have the rights for this action.": "Bu işlem için yetkiniz yok.",
-		"Your apps": "Uygulamaların",
-		"Internal error": "Dahili hata",
-		"Layout was updated elsewhere — reload and try again": "Düzen başka bir yerde değiştirildi — yeniden yükleyip tekrar deneyin",
-		"The layout is invalid — check the JSON structure and try again.": "Düzen geçersiz — JSON yapısını kontrol edip tekrar deneyin.",
-		"The layout is too large — remove entries and try again.": "Düzen çok büyük — öğeleri kaldırıp tekrar deneyin.",
-		"A folder or app entry is invalid — check the names and entries, then try again.": "Bir klasör veya uygulama girdisi geçersiz — adları ve öğeleri kontrol edip tekrar deneyin.",
-		"The request is incomplete or invalid — check the values and try again.": "İstek eksik veya geçersiz — değerleri kontrol edip tekrar deneyin.",
-		"Log in again to continue.": "Devam etmek için yeniden giriş yapın.",
-		"You do not have permission to change these settings.": "Bu ayarları değiştirme izniniz yok."
+		"Your apps": "Uygulamaların"
 	},
 	"pluralForm": "nplurals=1; plural=0;"
 }
