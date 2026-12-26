@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-or-later",
     "authors": [
         {
-            "name": "Alexander Mäule",
+            "name": "Alexander M\u00e4ule",
             "email": "info@software-by-design.de"
         }
     ],
@@ -14,6 +14,7 @@
     },
     "require-dev": {
         "nextcloud/ocp": "^32.0 || ^33.0 || ^34.0",
+        "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^9.6"
     },
     "autoload": {
